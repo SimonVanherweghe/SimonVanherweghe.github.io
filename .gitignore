@@ -1,6 +1,8 @@
 .DS_Store
 _site
 
+.playwright-mcp/
+
 # Logs
 logs
 *.log
@@ -138,3 +140,6 @@ pnpm-debug.log*
 # environment variables
 .env
 .env.production
+
+# Front Matter CMS local cache
+.frontmatter/database/
