@@ -9,12 +9,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Jost carries the identity: wordmark, titles, nav, labels. Set lowercase in CSS.
+/* Jost carries the identity: wordmark, titles, nav, labels. Wordmark, nav and labels are
+   set lowercase in their own rules; titles keep the case they are written in.
    Leading stays at 1.04 or looser: Jost's g hits the i-dot below it at 0.92. */
 h1, h2, h3 {
   font-family: var(--font-display);
   font-weight: 600;
-  text-transform: lowercase;
   line-height: 1.04;
   letter-spacing: -0.02em;
   text-wrap: balance;
